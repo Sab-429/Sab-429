@@ -3,19 +3,20 @@
 <tr>
 <td width="60%" valign="middle">
 
-Third-year Computer Science undergraduate at **NIT Agartala**,
-passionate about backend engineering, distributed systems,
-and cloud-native infrastructure.
 
-- 🚀 Backend development with Golang, REST APIs and gRPC.
-- ⚙️ Building distributed systems using RabbitMQ, Redis and PostgreSQL.
-- ☁️ Cloud infrastructure with AWS, Kubernetes and Terraform.
-- 🔄 CI/CD, GitOps, monitoring and DevSecOps.
-- 🌐 Full-stack development with React, Next.js and TypeScript.
-- 🧠 Practicing DSA and system design.
+Technical Expertise
 
-**Areas of Interest:** Backend Engineering | Distributed Systems |
-Cloud Computing | DevOps
+Backend Engineering: Golang, REST APIs, gRPC, Microservices Architecture.
+
+Distributed Systems: RabbitMQ, Redis, PostgreSQL, Asynchronous Messaging.
+
+Cloud & Infrastructure: AWS, Kubernetes, Terraform, Docker.
+
+DevOps & Automation: CI/CD, GitOps, ArgoCD, Infrastructure as Code, Monitoring, DevSecOps.
+
+Frontend Development: React, Next.js, TypeScript.
+
+Core Competencies: Data Structures & Algorithms, System Design, Microservices, Cloud Infrastructure.
 
 </td>
 
