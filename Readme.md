@@ -1,34 +1,4 @@
-## 👨‍💻 About Me
-<table>
-<tr>
-<td width="60%" valign="middle">
-
-
-Technical Expertise
-
-Backend Engineering: Golang, REST APIs, gRPC, Microservices Architecture.
-
-Distributed Systems: RabbitMQ, Redis, PostgreSQL, Asynchronous Messaging.
-
-Cloud & Infrastructure: AWS, Kubernetes, Terraform, Docker.
-
-DevOps & Automation: CI/CD, GitOps, ArgoCD, Infrastructure as Code, Monitoring, DevSecOps.
-
-Frontend Development: React, Next.js, TypeScript.
-
-Core Competencies: Data Structures & Algorithms, System Design, Microservices, Cloud Infrastructure.
-
-</td>
-
-<td width="40%" align="center" valign="middle">
-
-<img src="github-page.gif"
-     width="100%" alt="Distributed Systems Architecture Animation" />
-
-</td>
-</tr>
-</table>
-
+#About Me
 <p align="center">
   <a href="https://sabyasachisaha.in/" target="_blank">
     <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-sabyasachisaha.in-ff4500?style=for-the-badge&logo=google-chrome&logoColor=white" />
@@ -135,51 +105,5 @@ Core Competencies: Data Structures & Algorithms, System Design, Microservices, C
   </tr>
 </table>
 
-
----
-
-## 📊 GitHub Stats
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Sab-429">
-        <img src="https://github-readme-stats.vercel.app/api?username=Sab-429&show_icons=true&theme=tokyonight&rank_icon=github" alt="GitHub Stats" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Sab-429">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sab-429&layout=compact&theme=tokyonight" alt="Top Languages" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Sab-429">
-        <img src="https://streak-stats.demolab.com?user=Sab-429&theme=tokyonight" alt="GitHub Streak" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Sab-429">
-        <img src="https://raw.githubusercontent.com/Sab-429/Sab-429/output/github-contribution-grid-snake-dark.svg" alt="Contribution Grid" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/Sab-429" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/sabyasachi-saha-98a017336/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://x.com/Sabyasachi55314" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="https://sabyasachisaha.in/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-ff4500?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-</p>
 
 ---
