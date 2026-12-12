@@ -1,19 +1,12 @@
 ## 👨‍💻 About Me
 <table>
 <tr>
-<td width="60%" valign="middle">
+<td valign="middle">
 <p align="center">
   <a href="https://sabyasachisaha.in/" target="_blank">
     <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-sabyasachisaha.in-ff4500?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
 </p>
-
-</td>
-
-<td width="40%" align="center" valign="middle">
-
-<img src="github-page.gif"
-     width="100%" alt="Distributed Systems Architecture Animation" />
 
 </td>
 </tr>
